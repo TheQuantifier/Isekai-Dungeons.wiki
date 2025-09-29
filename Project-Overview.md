@@ -1,5 +1,3 @@
-# Project Overview
-
 **Engine**: Godot 4.5 (.NET/Mono build)  
 **Models**: Mixamo (shared skeleton structure)  
 **Theme**: Isekai dungeon crawler with RPG systems  
