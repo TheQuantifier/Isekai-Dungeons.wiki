@@ -1,5 +1,5 @@
 ## Core Requirements
-- **[Godot 4.5 (.NET/Mono)](https://godotengine.org/download/preview/mono)** → `Godot.mono` build required  
+- **[Godot 4.5 (.NET/Mono)](https://godotengine.org)** → `Godot.mono` build required  
 - **[.NET SDK](https://dotnet.microsoft.com/en-us/download)** (runtime for Mono builds)  
 
 ## Plugins / Assets
