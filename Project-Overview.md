@@ -10,6 +10,7 @@
 
 ## Folder Structure (Res://)
 
+```text
 res://
 ├── addons/             # Imported assets and pre-built projects
 ├── assets/             # Models, images, textures
