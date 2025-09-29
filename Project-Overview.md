@@ -10,13 +10,13 @@
 
 ## Folder Structure (Res://)
 res://
-├── addons/             # Imported Assets and Pre-built Projects
-├── assets/             # Models, images, textures
-├── autoload/           # Global singletons (game_manager.gd)
-├── config/             # Editable Settings for scripts
-├── core/               # Game logic (character, equipment, stats)
-├── data/               # Character data (.tres files)
-├── scenes/             # Gameplay world
-├── ui/                 # Menus and interface
-├── utilites/           # Helper Scripts used in main scripts
-├── zDungeon101Ideas/   # Random Ideas for this game - Not needed for the project
+├── addons/              Imported Assets and Pre-built Projects
+├── assets/              Models, images, textures
+├── autoload/            Global singletons (game_manager.gd)
+├── config/              Editable Settings for scripts
+├── core/                Game logic (character, equipment, stats)
+├── data/                Character data (.tres files)
+├── scenes/              Gameplay world
+├── ui/                  Menus and interface
+├── utilites/            Helper Scripts used in main scripts
+├── zDungeon101Ideas/    Random Ideas for this game - Not needed for the project
